@@ -6,14 +6,47 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		41EC74E82EE89AD100C5BFC0 /* MosstroyinformApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41EC74E72EE89AD100C5BFC0 /* MosstroyinformApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		41EC74E42EE89AD100C5BFC0 /* Mosstroyinform.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mosstroyinform.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4128E7202F115A7A00D794C7 /* Mosstroyinform.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mosstroyinform.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41EC74E72EE89AD100C5BFC0 /* MosstroyinformApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MosstroyinformApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4128E7222F115A9100D794C7 /* Exceptions for "Mosstroyinform" folder in "Mosstroyinform" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 41EC74E32EE89AD100C5BFC0 /* Mosstroyinform */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		41EC74E62EE89AD100C5BFC0 /* Mosstroyinform */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4128E7222F115A9100D794C7 /* Exceptions for "Mosstroyinform" folder in "Mosstroyinform" target */,
+			);
 			path = Mosstroyinform;
+			sourceTree = "<group>";
+		};
+		41EC74F22EE89B3600C5BFC0 /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		41EC74FF2EE89B6B00C5BFC0 /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		41EC75132EE89BA100C5BFC0 /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,17 +65,13 @@
 		41EC74DB2EE89AD100C5BFC0 = {
 			isa = PBXGroup;
 			children = (
+				41EC75132EE89BA100C5BFC0 /* Views */,
+				41EC74FF2EE89B6B00C5BFC0 /* Services */,
 				41EC74E62EE89AD100C5BFC0 /* Mosstroyinform */,
-				41EC74E52EE89AD100C5BFC0 /* Products */,
+				41EC74F22EE89B3600C5BFC0 /* Models */,
+				41EC74E72EE89AD100C5BFC0 /* MosstroyinformApp.swift */,
+				4128E7202F115A7A00D794C7 /* Mosstroyinform.app */,
 			);
-			sourceTree = "<group>";
-		};
-		41EC74E52EE89AD100C5BFC0 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				41EC74E42EE89AD100C5BFC0 /* Mosstroyinform.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -62,12 +91,15 @@
 			);
 			fileSystemSynchronizedGroups = (
 				41EC74E62EE89AD100C5BFC0 /* Mosstroyinform */,
+				41EC74F22EE89B3600C5BFC0 /* Models */,
+				41EC74FF2EE89B6B00C5BFC0 /* Services */,
+				41EC75132EE89BA100C5BFC0 /* Views */,
 			);
 			name = Mosstroyinform;
 			packageProductDependencies = (
 			);
 			productName = Mosstroyinform;
-			productReference = 41EC74E42EE89AD100C5BFC0 /* Mosstroyinform.app */;
+			productReference = 4128E7202F115A7A00D794C7 /* Mosstroyinform.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +127,7 @@
 			mainGroup = 41EC74DB2EE89AD100C5BFC0;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 41EC74E52EE89AD100C5BFC0 /* Products */;
+			productRefGroup = 41EC74DB2EE89AD100C5BFC0;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -119,6 +151,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41EC74E82EE89AD100C5BFC0 /* MosstroyinformApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,13 +284,18 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQNTWDSGK9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mosstroyinform/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Для сохранения скриншотов с видеотрансляции стройки";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Для доступа к сохраненным фотографиям";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -282,13 +320,18 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = CQNTWDSGK9;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mosstroyinform/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Для сохранения скриншотов с видеотрансляции стройки";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Для доступа к сохраненным фотографиям";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
